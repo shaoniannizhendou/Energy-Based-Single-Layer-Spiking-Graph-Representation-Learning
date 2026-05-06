@@ -1,10 +1,9 @@
 ## Running the code
 
 ```bash
-cd /home/zjx/spike-attractor/submission_core_code
 python train.py \
   --dataset PubMed \
-  --data_path /data/zjx/esa \
+  --data_path <>\
   --device cuda:0 \
   --epochs 200 \
   --hidden_dim 64 \
@@ -66,5 +65,4 @@ After training, the specified `output_dir` will contain:
 - `CS`
 - `Physics`
 - `arXiv`
-
 
