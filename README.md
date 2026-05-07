@@ -48,12 +48,7 @@ PubMed training runs:
 - `use_hidden_spike=1`
 - `use_checkpoint=0`
 
-## Outputs
 
-After training, the specified `output_dir` will contain:
-
-- `best_model.pt`
-- `summary.json`
 
 ## Supported datasets
 
