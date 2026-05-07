@@ -1,10 +1,10 @@
 ## Running the code
 
 ```bash
-python train.py \
-  --dataset PubMed \
+python main.py \
+  --dataset <> \
   --data_path <>\
-  --device cuda:0 \
+  --device 0 \
   --epochs 200 \
   --hidden_dim 64 \
   --time_steps 16 \
@@ -25,7 +25,7 @@ python train.py \
   --use_checkpoint 0 \
   --use_hidden_spike 1 \
   --seed 6 \
-  --output_dir ./runs/pubmed_seed6
+  --output_dir <>
 ```
 
 ## PubMed example
@@ -34,7 +34,7 @@ The command above uses the PubMed hyperparameter setting adopted in our best
 PubMed training runs:
 
 - `hidden_dim=64`
-- `time_steps=8`
+- `time_steps=12`
 - `dt=1.0`
 - `tau=2.0`
 - `alpha=2.0`
